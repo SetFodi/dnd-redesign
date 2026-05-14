@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Start Your Project — DnD Solutions</title>
+  <meta name="description" content="Tell us about your project — we'll build the system that gets you there." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="nav-logo">
+        <img src="dndlogo.webp" alt="DnD Solutions" class="nav-logo-img" />
+        <span class="nav-logo-suffix">Solutions</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="contact.html" class="is-active">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">
+        Start a project
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span></button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Atmospheric background -->
+    <div class="hero-bg" style="height: 80vh;">
+      <div class="hero-grid"></div>
+      <div class="hero-aurora"></div>
+      <div class="hero-orb one"></div>
+      <div class="hero-orb two"></div>
+    </div>
+
+    <div class="container">
+      <div class="contact-layout">
+        <!-- Info side -->
+        <aside>
+          <span class="eyebrow reveal-fade" style="--d: 0s">Get in touch</span>
+          <h1 class="contact-info-title">
+            <span class="reveal-word" style="--d:.05s">Start</span>
+            <span class="reveal-word" style="--d:.12s">Your</span>
+            <span class="reveal-word italic" style="--d:.2s; color: var(--accent);">Project.</span>
+          </h1>
+          <p class="contact-info-desc reveal-fade" style="--d: .35s">
+            Tell us about your needs — then we&rsquo;ll build the system that gets you there. We typically reply within 1 business day.
+          </p>
+
+          <div class="contact-process">
+            <div class="contact-step">
+              <span class="contact-step-num">01</span>
+              <div>
+                <h4>Consultation Call</h4>
+                <p>We review your current state, goals, budget, and timelines.</p>
+              </div>
+            </div>
+            <div class="contact-step">
+              <span class="contact-step-num">02</span>
+              <div>
+                <h4>Custom Blueprint</h4>
+                <p>We design the roadmap and send a proposal with a quote.</p>
+              </div>
+            </div>
+            <div class="contact-step">
+              <span class="contact-step-num">03</span>
+              <div>
+                <h4>Execution</h4>
+                <p>We build, iterate, and ship your finished product.</p>
+              </div>
+            </div>
+            <div class="contact-step">
+              <span class="contact-step-num">04</span>
+              <div>
+                <h4>Growth</h4>
+                <p>We provide ongoing support and product optimization.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-direct">
+            <span class="ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </span>
+            <div class="meta">
+              <span class="meta-label">Email us directly</span>
+              <a href="mailto:info@dndsolutions.io">info@dndsolutions.io</a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Form side -->
+        <form class="contact-form" id="contactForm" autocomplete="on" novalidate>
+          <div class="form-row split">
+            <div>
+              <label class="form-label" for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" class="form-input" placeholder="Jane Doe" required />
+            </div>
+            <div>
+              <label class="form-label" for="email">Email</label>
+              <input id="email" name="email" type="email" class="form-input" placeholder="jane@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="company">Company <span class="opt">(optional)</span></label>
+            <input id="company" name="company" type="text" class="form-input" placeholder="Your company" />
+          </div>
+
+          <div class="form-row">
+            <label class="form-label">What are you interested in? <span class="opt">Select all that apply</span></label>
+            <div class="checkbox-grid">
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="lra" />
+                <span class="check-box"></span>
+                <span>Local Revenue Agent</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="website" />
+                <span class="check-box"></span>
+                <span>Custom Website</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="project" />
+                <span class="check-box"></span>
+                <span>Custom Project</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="seo" />
+                <span class="check-box"></span>
+                <span>SEO &amp; Strategy</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="ai" />
+                <span class="check-box"></span>
+                <span>Automation &amp; AI</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="interest" value="other" />
+                <span class="check-box"></span>
+                <span>Something else</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="details">Project Details</label>
+            <textarea id="details" name="details" class="form-textarea" placeholder="A few lines about what you&rsquo;re looking to build — goals, audience, timeline, any context that helps." required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <div class="form-note">
+              <span class="dot"></span>
+              We typically reply within 1 business day.
+            </div>
+            <button type="submit" class="btn btn-accent">
+              Submit Inquiry
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <p style="margin-top: 1.5rem; font-size: 0.75rem; color: var(--text-dim); line-height: 1.6;">
+            By submitting, you agree to our Privacy Policy and Terms of Service. Site protected by reCAPTCHA.
+          </p>
+        </form>
+      </div>
+
+      <!-- Success message (hidden by default) -->
+      <div id="successMsg" style="display:none; text-align:center; padding: 6rem 2rem;">
+        <div style="width: 72px; height: 72px; margin: 0 auto 1.5rem; border-radius: 50%; background: rgba(34, 211, 238, 0.12); display: inline-flex; align-items: center; justify-content: center; color: var(--accent-2);">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5 9-9"/></svg>
+        </div>
+        <h2 class="display" style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem;">Inquiry received.</h2>
+        <p style="color: var(--text-muted); max-width: 440px; margin: 0 auto;">Thanks — we&rsquo;ll review your project and get back to you within one business day.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top: 4rem;">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="nav-logo">
+            <img src="dndlogo.webp" alt="DnD Solutions" class="nav-logo-img" />
+            <span class="nav-logo-suffix">Solutions</span>
+          </a>
+          <p class="footer-brand-text">We design, build, and deploy custom software solutions that streamline work and scale your business.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="solutions.html#lra">Local Revenue Agent</a></li>
+            <li><a href="solutions.html#websites">Custom Websites</a></li>
+            <li><a href="solutions.html#projects">Custom Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-mega">
+        <span class="footer-mega-word">DnD Solutions</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DnD Solutions. All rights reserved.</span>
+        <span>Made with intent · info@dndsolutions.io</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

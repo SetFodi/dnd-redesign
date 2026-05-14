@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DnD Solutions — We design, build, and deploy custom software</title>
+  <meta name="description" content="DnD Solutions designs, builds, and deploys custom software that streamlines work and scales your business." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Geist:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="nav-logo">
+        <img src="dndlogo.webp" alt="DnD Solutions" class="nav-logo-img" />
+        <span class="nav-logo-suffix">Solutions</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="is-active">Home</a></li>
+        <li><a href="solutions.html">Solutions</a></li>
+        <li><a href="index.html#products">Products</a></li>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">
+        Start a project
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span></button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-aurora"></div>
+        <div class="hero-orb one"></div>
+        <div class="hero-orb two"></div>
+      </div>
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-tag reveal-fade" style="--d: 0s">
+            <span class="pulse"></span>
+            <span>Now booking Q2 2026 engagements</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="reveal-word" style="--d:.05s">We</span>
+            <span class="reveal-word" style="--d:.12s">design,</span>
+            <span class="reveal-word accent italic" style="--d:.19s">build</span><br />
+            <span class="reveal-word" style="--d:.26s">and</span>
+            <span class="reveal-word" style="--d:.32s">deploy</span>
+            <span class="reveal-word software-accent italic" style="--d:.39s">software</span><br />
+            <span class="reveal-word" style="--d:.46s">that</span>
+            <span class="reveal-word" style="--d:.53s">scales</span>
+            <span class="reveal-word italic" style="--d:.6s">businesses.</span>
+          </h1>
+          <p class="hero-desc reveal-fade" style="--d: .75s">
+            From standalone SaaS products to client revenue systems and bespoke internal tools — we ship software that streamlines work and compounds value over time.
+          </p>
+          <div class="hero-actions reveal-fade" style="--d: .85s">
+            <a href="contact.html" class="btn btn-accent">
+              Start your project
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="solutions.html" class="btn btn-ghost">Explore services</a>
+          </div>
+          <div class="hero-meta reveal-fade" style="--d: .95s">
+            <div class="hero-meta-item">
+              <span class="hero-meta-num" data-count="3">0</span>
+              <span class="hero-meta-label">Solution tracks</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-num" data-count="12">0</span>
+              <span class="hero-meta-label">Public examples</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-num" data-count="1">0</span>
+              <span class="hero-meta-label">Business-day reply</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee" aria-label="Partners and clients">
+      <div class="marquee-label">Trusted by operators, partners &amp; founders</div>
+      <div class="marquee-track">
+        <img class="marquee-logo" src="assets/logos/autobay_logo.png" alt="Autobay" />
+        <img class="marquee-logo" src="assets/logos/Bullpen.png" alt="Bullpen Supps" />
+        <img class="marquee-logo" src="assets/logos/dealerhomelogo.png" alt="Dealerhome" />
+        <img class="marquee-logo" src="assets/logos/ashland-diesel_logo.png" alt="Ashland Diesel" />
+        <img class="marquee-logo" src="assets/logos/dogdayslogo.png" alt="Dog Days" />
+        <img class="marquee-logo" src="assets/logos/simplehomeoffer_logo.png" alt="Simple Home Offer" />
+        <img class="marquee-logo" src="assets/logos/Holmanpitts_logo.png" alt="Holman &amp; Pitts" />
+        <img class="marquee-logo" src="assets/logos/Lloydsons_logo.png" alt="Lloyd &amp; Son" />
+        <img class="marquee-logo" src="assets/logos/domsellshomes_logo.png" alt="Dominic Sells Homes" />
+        <img class="marquee-logo" src="assets/logos/nj_widened.png" alt="NJ Dealer Tax" />
+        <!-- duplicate for seamless scroll -->
+        <img class="marquee-logo" src="assets/logos/autobay_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/Bullpen.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/dealerhomelogo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/ashland-diesel_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/dogdayslogo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/simplehomeoffer_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/Holmanpitts_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/Lloydsons_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/domsellshomes_logo.png" alt="" aria-hidden="true" />
+        <img class="marquee-logo" src="assets/logos/nj_widened.png" alt="" aria-hidden="true" />
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">Products &amp; platforms</span>
+            <h2 class="section-title">Standalone platforms <span class="italic">we own</span> and scale.</h2>
+          </div>
+          <p class="section-sub">Subscription products and workflow tools built to solve recurring business problems — battle-tested in the wild.</p>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card feature">
+            <div>
+              <span class="product-badge"><span style="width:6px;height:6px;background:var(--accent);border-radius:50%"></span> Lead generation</span>
+              <h3 class="product-name">Nuviz</h3>
+              <p class="product-desc">A lead discovery platform helping digital marketers and developers identify local businesses lacking web presence, weak reviews, or missing contact info.</p>
+            </div>
+            <div class="product-visual">
+              <div class="mock-app">
+                <div class="mock-search">
+                  <span class="ico">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                  </span>
+                  <span>HVAC contractors · 90210</span>
+                  <span class="pill">47 leads</span>
+                </div>
+                <div class="mock-rows">
+                  <div class="mock-row-item hot">
+                    <div class="mock-avatar" style="background: linear-gradient(135deg, #4d9fff, #22d3ee);">BH</div>
+                    <div class="mock-row-info">
+                      <div class="mock-row-name">Bayside Hardware Co.</div>
+                      <div class="mock-row-meta">No website · 2.3★ · 18 reviews</div>
+                    </div>
+                    <div class="mock-score">92</div>
+                  </div>
+                  <div class="mock-row-item">
+                    <div class="mock-avatar" style="background: linear-gradient(135deg, #80b9ff, #4d9fff);">MV</div>
+                    <div class="mock-row-info">
+                      <div class="mock-row-name">Mountain View HVAC</div>
+                      <div class="mock-row-meta">Outdated · 3.1★ · No GMB</div>
+                    </div>
+                    <div class="mock-score">78</div>
+                  </div>
+                  <div class="mock-row-item">
+                    <div class="mock-avatar" style="background: linear-gradient(135deg, #1e60d4, #7c4dff);">RP</div>
+                    <div class="mock-row-info">
+                      <div class="mock-row-name">Ridgeway Plumbing</div>
+                      <div class="mock-row-meta">No phone · 2.8★ · 31 rev</div>
+                    </div>
+                    <div class="mock-score">71</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="https://nuviz.io" target="_blank" rel="noopener" class="product-link">
+              Visit nuviz.io
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+
+          <article class="bento-card side">
+            <div>
+              <span class="product-badge"><span style="width:6px;height:6px;background:var(--accent-3);border-radius:50%"></span> Real Estate AI</span>
+              <h3 class="product-name">Realescout</h3>
+              <p class="product-desc">AI-powered workflow automating property search, CRM integration, and client email generation for real estate agents.</p>
+            </div>
+            <div class="product-visual">
+              <div class="match-app">
+                <div class="match-head">
+                  <span>MATCHES · TODAY</span>
+                  <span class="live"><span class="dot"></span> +12 new</span>
+                </div>
+                <div class="match-grid">
+                  <div class="match-card">
+                    <div class="match-thumb"></div>
+                    <div class="match-info">
+                      <div class="top">
+                        <span>3BR · Lakefront</span>
+                        <span class="price">$840K</span>
+                      </div>
+                      <div class="bottom">2.4 mi · Notified Sarah K.</div>
+                    </div>
+                    <div class="match-score-bar" style="--w: 98%"></div>
+                  </div>
+                  <div class="match-card">
+                    <div class="match-thumb alt"></div>
+                    <div class="match-info">
+                      <div class="top">
+                        <span>4BR · Modern Build</span>
+                        <span class="price">$1.2M</span>
+                      </div>
+                      <div class="bottom">6.1 mi · Notified J. Patel</div>
+                    </div>
+                    <div class="match-score-bar" style="--w: 91%"></div>
+                  </div>
+                  <div class="match-card">
+                    <div class="match-thumb alt2"></div>
+                    <div class="match-info">
+                      <div class="top">
+                        <span>2BR · Downtown Loft</span>
+                        <span class="price">$615K</span>
+                      </div>
+                      <div class="bottom">1.8 mi · Draft sent</div>
+                    </div>
+                    <div class="match-score-bar" style="--w: 87%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <a href="https://www.realescout.ai/" target="_blank" rel="noopener" class="product-link">
+              Visit realescout.ai
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions overview -->
+    <section class="section" id="solutions">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">Client &amp; partner systems</span>
+            <h2 class="section-title">Three ways we <span class="italic">work with you.</span></h2>
+          </div>
+          <p class="section-sub">Whether you need a flagship revenue system, a high-converting site, or a bespoke internal tool — we scope to fit.</p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card featured">
+            <div class="solution-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3-9 4 18 3-9h4"/></svg>
+            </div>
+            <h3>Local Revenue Agent</h3>
+            <p>One revenue system that combines a landing page, intake forms, CRM, scheduling, and AI voice — engineered for service trades.</p>
+            <ul class="solution-list">
+              <li>Conversion-tuned landing page</li>
+              <li>Lead intake + CRM</li>
+              <li>Bookings &amp; scheduling</li>
+              <li>AI voice agent</li>
+            </ul>
+            <a href="solutions.html#lra" class="btn-link">Learn more</a>
+          </article>
+
+          <article class="solution-card">
+            <div class="solution-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 14h2"/></svg>
+            </div>
+            <h3>Custom Websites</h3>
+            <p>High-performance pages optimized for ranking and lead capture — conversion-focused structure, messaging, and SEO foundations.</p>
+            <ul class="solution-list">
+              <li>Conversion strategy</li>
+              <li>SEO foundations</li>
+              <li>Modern frameworks</li>
+              <li>Lead capture</li>
+            </ul>
+            <a href="solutions.html#websites" class="btn-link">Learn more</a>
+          </article>
+
+          <article class="solution-card">
+            <div class="solution-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 18 22 12 16 6M8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Custom Projects</h3>
+            <p>Bespoke management systems, internal tools, and operational platforms — dealership systems, clinic software, dashboards, portals.</p>
+            <ul class="solution-list">
+              <li>Operational dashboards</li>
+              <li>Portals &amp; workflows</li>
+              <li>Internal tooling</li>
+              <li>Industry-specific platforms</li>
+            </ul>
+            <a href="solutions.html#projects" class="btn-link">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio / Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <span class="eyebrow">Selected work</span>
+            <h2 class="section-title">Stunning, responsive web-apps <span class="italic">in the wild.</span></h2>
+          </div>
+          <p class="section-sub">A curated look at recent client builds — from supplements to law firms to dealer portals.</p>
+        </div>
+
+        <div class="portfolio">
+          <a href="https://bullpensupps.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/Bullpen.png" alt="Bullpen Supps logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">01 · E-commerce</span>
+                <div class="portfolio-name">Bullpen Supps</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://dms-lander.dndsolutions.dev/" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/dealerhomelogo.png" alt="Dealerhome logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">02 · SaaS</span>
+                <div class="portfolio-name">Dealerhome</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://ashlanddiesel.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/ashland-diesel_logo.png" alt="Ashland Diesel logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">03 · Service</span>
+                <div class="portfolio-name">Ashland Diesel</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://dogdays.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/dogdayslogo.png" alt="Dog Days logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">04 · Hospitality</span>
+                <div class="portfolio-name">Dog Days</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://www.simplehomeoffer.org/" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/simplehomeoffer_logo.png" alt="Simple Home Offer logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">05 · Real estate</span>
+                <div class="portfolio-name">Simple Home Offer</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://vincent-ranieri.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/vincentranieri.png" alt="Vincent Ranieri logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">06 · Personal</span>
+                <div class="portfolio-name">Vincent Ranieri</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://tamaqualaw.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/Holmanpitts_logo.png" alt="Holman &amp; Pitts logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">07 · Legal</span>
+                <div class="portfolio-name">Holman &amp; Pitts</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://lloyd-sons.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/Lloydsons_logo.png" alt="Lloyd &amp; Son logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">08 · HVAC</span>
+                <div class="portfolio-name">Lloyd &amp; Son</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://dominicsellshomes.net" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/domsellshomes_logo.png" alt="Dominic Sells Homes logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">09 · Realtor</span>
+                <div class="portfolio-name">Dominic Sells Homes</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+          <a href="https://nasts.dndsolutions.dev" target="_blank" rel="noopener" class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/logos/nj_widened.png" alt="NJ Dealer Tax logo" loading="lazy" />
+            </div>
+            <div class="portfolio-meta">
+              <div class="portfolio-info">
+                <span class="portfolio-num">10 · Portal</span>
+                <div class="portfolio-name">NJ Dealer Tax</div>
+              </div>
+              <div class="portfolio-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Process</span>
+          <h2 class="section-title">A clear path <span class="italic">from idea to ship.</span></h2>
+          <p class="section-sub">Four phases. Predictable timelines. Real software at the end.</p>
+        </div>
+
+        <div class="process">
+          <div class="process-step">
+            <div class="process-num">01 — DISCOVERY</div>
+            <h3>Consultation Call</h3>
+            <p>We review your current state, goals, budget, and timelines.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">02 — STRATEGY</div>
+            <h3>Custom Blueprint</h3>
+            <p>We design the roadmap and send a proposal with a quote.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">03 — BUILD</div>
+            <h3>Execution</h3>
+            <p>We build, iterate, and ship your finished product.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-num">04 — GROW</div>
+            <h3>Growth</h3>
+            <p>We provide ongoing support and product optimization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <span class="eyebrow" style="justify-content:center; display:inline-flex;">Ready when you are</span>
+          <h2 class="cta-title">Let&rsquo;s build the system <br><span class="italic" style="color:var(--accent)">that gets you there.</span></h2>
+          <p class="cta-desc">Book a consultation call — we&rsquo;ll review your current state, goals, and timelines, then send a custom blueprint within days.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-accent">
+              Start your project
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="mailto:info@dndsolutions.io" class="btn btn-ghost">info@dndsolutions.io</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="nav-logo">
+            <img src="dndlogo.webp" alt="DnD Solutions" class="nav-logo-img" />
+            <span class="nav-logo-suffix">Solutions</span>
+          </a>
+          <p class="footer-brand-text">We design, build, and deploy custom software solutions that streamline work and scale your business.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="solutions.html#lra">Local Revenue Agent</a></li>
+            <li><a href="solutions.html#websites">Custom Websites</a></li>
+            <li><a href="solutions.html#projects">Custom Projects</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-mega">
+        <span class="footer-mega-word">DnD Solutions</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 DnD Solutions. All rights reserved.</span>
+        <span>Made with intent · info@dndsolutions.io</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
